@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Blue Light Filter</string>
+    <string name="accessibility_description">Enables full display screen dimming and blue light filter over the entire screen including system bars.</string>
+</resources>
